@@ -4,6 +4,9 @@
 This project is a 3D Endless Runner game where the player continuously moves forward through an infinite environment, avoiding obstacles and collecting items to increase score.
 The objective is to survive as long as possible while the game gradually increases in difficulty through speed progression.
 
+### Note : 
+Inside the Assests > Split_Screen_task folder. Inside this folder all the work regarding the task will be available.
+
 ### Gameplay Mechanics : 
   1. Player moves forward automatically.
   2. Tap / Click to make the player jump.
